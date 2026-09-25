@@ -8,6 +8,9 @@ Nuestro Challenge monitorea la disponibilidad y escasez de agua en puntos críti
 
 2. Diseño de la conectividad
 
+<img width="731" height="616" alt="image" src="https://github.com/user-attachments/assets/dfac9273-f4e3-4af6-bd32-6d89d91dc9e7" />
+
+
 Tipo de red:
 
 WLAN "IoT-Agua" (192.168.10.0/24): agrupa los nodos de monitoreo hídrico de forma inalámbrica.
@@ -70,11 +73,11 @@ Configuramos el Broker MQTT con autenticación de usuario, y conectamos NODO1-MQ
 
 Retos enfrentados y solución:
 
-(Reemplacen esto con lo que realmente les pasó, por ejemplo:)
+
 
 Al inicio tuvimos un problema de direccionamiento IP entre subredes. Lo resolvimos revisando la configuración del gateway en cada dispositivo.
 
-(Inserten aquí capturas de pantalla de la topología y de la conexión exitosa del cliente al broker.)
+
 
 5. Referencias
 
