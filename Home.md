@@ -65,11 +65,25 @@ DASHBOARD: PC que representa el tablero de consulta del usuario final.
 
 4. Proceso de validación en Cisco Packet Tracer
 
-Armamos la topología completa con los dispositivos descritos arriba, distribuidos en las dos subredes.
+Armamos la topología completa con los dispositivos descritos arriba, distribuidos en las dos subredes: la WLAN de nodos (192.168.10.0/24) y la LAN de servicios (192.168.20.0/24).
 
-Configuramos las direcciones IP de cada dispositivo y verificamos la conectividad entre la WLAN de nodos y la LAN de servicios a través del router.
+Configuramos las direcciones IP de cada dispositivo y verificamos la conectividad entre subredes con ping desde IOT-PLATFORM-CLIENT hacia el broker (192.168.20.20), confirmando 4 de 4 paquetes recibidos sin pérdida.
 
-Configuramos el Broker MQTT con autenticación de usuario, y conectamos NODO1-MQTT como cliente autenticado al broker.
+<img width="502" height="411" alt="image" src="https://github.com/user-attachments/assets/d1a2151c-cf3a-482c-8bf0-d37d83e8a61b" />
+
+
+Configuramos el Broker MQTT con autenticación de usuario (diegogopa), y conectamos NODO1-MQTT y IOT-PLATFORM-CLIENT como clientes autenticados al broker.
+
+<img width="1820" height="677" alt="image" src="https://github.com/user-attachments/assets/77f5ed1a-efd4-438e-90dc-0e6096de5bc8" />
+
+Publicamos un mensaje de prueba desde NODO1-MQTT en el tópico sabana/puntoA/nivel con el valor 75, y confirmamos su recepción exitosa en IOT-PLATFORM-CLIENT, validando el flujo MQTT completo: nodo publicador → broker → plataforma suscriptora.
+
+<img width="607" height="430" alt="image" src="https://github.com/user-attachments/assets/f5962a68-7ed6-4d98-8695-a464cf93606b" />
+
+
+
+<img width="1830" height="641" alt="Screenshot 2026-09-25 205057" src="https://github.com/user-attachments/assets/11573116-e475-4cd6-9422-c86c4b3e1e82" />
+
 
 Retos enfrentados y solución:
 
